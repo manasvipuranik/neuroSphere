@@ -1,0 +1,908 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/adept/pioneer3/protos/Pioneer3dx.proto"
+
+WorldInfo {
+  info [
+    "NeuroSphere OS — Autonomous Robot Fleet"
+    "4x Pioneer3DX | Webots R2025a"
+  ]
+  title "NeuroSphere Warehouse"
+  coordinateSystem "NUE"
+}
+Viewpoint {
+  orientation 0.6426649396384759 0.2028223576985278 0.738813147268702 4.669477129675948
+  position -7.302111954549996 18.553208370444796 -26.61866300557322
+  follow "R01"
+}
+TexturedBackground {
+  texture "factory"
+}
+TexturedBackgroundLight {
+}
+DEF WAREHOUSE_FLOOR Solid {
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.28 0.28 0.3
+        roughness 0.9
+        metalness 0.1
+      }
+      geometry Box {
+        size 20 0.02 30
+      }
+    }
+  ]
+  name "warehouse_floor"
+  boundingObject Box {
+    size 20 0.02 30
+  }
+  locked TRUE
+}
+DEF WALL_NORTH Solid {
+  translation 0 1.5 -15
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.75 0.75 0.78
+        roughness 0.9
+      }
+      geometry Box {
+        size 20 3 0.2
+      }
+    }
+  ]
+  name "wall_north"
+  boundingObject Box {
+    size 20 3 0.2
+  }
+  locked TRUE
+}
+DEF WALL_SOUTH Solid {
+  translation 0 1.5 15
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.75 0.75 0.78
+        roughness 0.9
+      }
+      geometry Box {
+        size 20 3 0.2
+      }
+    }
+  ]
+  name "wall_south"
+  boundingObject Box {
+    size 20 3 0.2
+  }
+  locked TRUE
+}
+DEF WALL_WEST Solid {
+  translation -10 1.5 0
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.75 0.75 0.78
+        roughness 0.9
+      }
+      geometry Box {
+        size 0.2 3 30
+      }
+    }
+  ]
+  name "wall_west"
+  boundingObject Box {
+    size 0.2 3 30
+  }
+  locked TRUE
+}
+DEF WALL_EAST Solid {
+  translation 10 1.5 0
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.75 0.75 0.78
+        roughness 0.9
+      }
+      geometry Box {
+        size 0.2 3 30
+      }
+    }
+  ]
+  name "wall_east"
+  boundingObject Box {
+    size 0.2 3 30
+  }
+  locked TRUE
+}
+DEF LIGHT_1 SpotLight {
+  attenuation 0 0 1
+  beamWidth 0.8
+  cutOffAngle 1.2
+  direction 0 -1 0
+  intensity 3
+  location -5 5 -8
+  castShadows TRUE
+}
+DEF LIGHT_2 SpotLight {
+  attenuation 0 0 1
+  beamWidth 0.8
+  cutOffAngle 1.2
+  direction 0 -1 0
+  intensity 3
+  location 5 5 -8
+  castShadows TRUE
+}
+DEF LIGHT_3 SpotLight {
+  attenuation 0 0 1
+  beamWidth 0.8
+  cutOffAngle 1.2
+  direction 0 -1 0
+  intensity 3
+  location -5 5 0
+  castShadows TRUE
+}
+DEF LIGHT_4 SpotLight {
+  attenuation 0 0 1
+  beamWidth 0.8
+  cutOffAngle 1.2
+  direction 0 -1 0
+  intensity 3
+  location 5 5 0
+  castShadows TRUE
+}
+DEF LIGHT_5 SpotLight {
+  attenuation 0 0 1
+  beamWidth 0.8
+  cutOffAngle 1.2
+  direction 0 -1 0
+  intensity 3
+  location -5 5 8
+  castShadows TRUE
+}
+DEF LIGHT_6 SpotLight {
+  attenuation 0 0 1
+  beamWidth 0.8
+  cutOffAngle 1.2
+  direction 0 -1 0
+  intensity 3
+  location 5 5 8
+  castShadows TRUE
+}
+DEF SHELF_L1_A Solid {
+  translation -7.5 1.1 -10
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.18 0.32 0.58
+        roughness 0.7
+      }
+      geometry Box {
+        size 2 2.2 0.8
+      }
+    }
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.9 0.9 0.9
+        roughness 0.5
+      }
+      geometry Box {
+        size 2.01 0.04 0.81
+      }
+    }
+  ]
+  name "shelf_L1_A"
+  boundingObject Box {
+    size 2 2.2 0.8
+  }
+  locked TRUE
+}
+DEF SHELF_L1_B Solid {
+  translation -5 1.1 -10
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.18 0.32 0.58
+        roughness 0.7
+      }
+      geometry Box {
+        size 2 2.2 0.8
+      }
+    }
+  ]
+  name "shelf_L1_B"
+  boundingObject Box {
+    size 2 2.2 0.8
+  }
+  locked TRUE
+}
+DEF SHELF_L1_C Solid {
+  translation -2.5 1.1 -10
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.18 0.32 0.58
+        roughness 0.7
+      }
+      geometry Box {
+        size 2 2.2 0.8
+      }
+    }
+  ]
+  name "shelf_L1_C"
+  boundingObject Box {
+    size 2 2.2 0.8
+  }
+  locked TRUE
+}
+DEF SHELF_L2_A Solid {
+  translation -7.5 1.1 -3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.18 0.32 0.58
+        roughness 0.7
+      }
+      geometry Box {
+        size 2 2.2 0.8
+      }
+    }
+  ]
+  name "shelf_L2_A"
+  boundingObject Box {
+    size 2 2.2 0.8
+  }
+  locked TRUE
+}
+DEF SHELF_L2_B Solid {
+  translation -5 1.1 -3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.18 0.32 0.58
+        roughness 0.7
+      }
+      geometry Box {
+        size 2 2.2 0.8
+      }
+    }
+  ]
+  name "shelf_L2_B"
+  boundingObject Box {
+    size 2 2.2 0.8
+  }
+  locked TRUE
+}
+DEF SHELF_L2_C Solid {
+  translation -2.5 1.1 -3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.18 0.32 0.58
+        roughness 0.7
+      }
+      geometry Box {
+        size 2 2.2 0.8
+      }
+    }
+  ]
+  name "shelf_L2_C"
+  boundingObject Box {
+    size 2 2.2 0.8
+  }
+  locked TRUE
+}
+DEF SHELF_L3_A Solid {
+  translation -7.5 1.1 5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.18 0.32 0.58
+        roughness 0.7
+      }
+      geometry Box {
+        size 2 2.2 0.8
+      }
+    }
+  ]
+  name "shelf_L3_A"
+  boundingObject Box {
+    size 2 2.2 0.8
+  }
+  locked TRUE
+}
+DEF SHELF_L3_B Solid {
+  translation -5 1.1 5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.18 0.32 0.58
+        roughness 0.7
+      }
+      geometry Box {
+        size 2 2.2 0.8
+      }
+    }
+  ]
+  name "shelf_L3_B"
+  boundingObject Box {
+    size 2 2.2 0.8
+  }
+  locked TRUE
+}
+DEF SHELF_L3_C Solid {
+  translation -2.5 1.1 5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.18 0.32 0.58
+        roughness 0.7
+      }
+      geometry Box {
+        size 2 2.2 0.8
+      }
+    }
+  ]
+  name "shelf_L3_C"
+  boundingObject Box {
+    size 2 2.2 0.8
+  }
+  locked TRUE
+}
+DEF SHELF_R1_A Solid {
+  translation 2.5 1.1 -10
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.55 0.28 0.1
+        roughness 0.7
+      }
+      geometry Box {
+        size 2 2.2 0.8
+      }
+    }
+  ]
+  name "shelf_R1_A"
+  boundingObject Box {
+    size 2 2.2 0.8
+  }
+  locked TRUE
+}
+DEF SHELF_R1_B Solid {
+  translation 5 1.1 -10
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.55 0.28 0.1
+        roughness 0.7
+      }
+      geometry Box {
+        size 2 2.2 0.8
+      }
+    }
+  ]
+  name "shelf_R1_B"
+  boundingObject Box {
+    size 2 2.2 0.8
+  }
+  locked TRUE
+}
+DEF SHELF_R1_C Solid {
+  translation 7.5 1.1 -10
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.55 0.28 0.1
+        roughness 0.7
+      }
+      geometry Box {
+        size 2 2.2 0.8
+      }
+    }
+  ]
+  name "shelf_R1_C"
+  boundingObject Box {
+    size 2 2.2 0.8
+  }
+  locked TRUE
+}
+DEF SHELF_R2_A Solid {
+  translation 2.5 1.1 -3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.55 0.28 0.1
+        roughness 0.7
+      }
+      geometry Box {
+        size 2 2.2 0.8
+      }
+    }
+  ]
+  name "shelf_R2_A"
+  boundingObject Box {
+    size 2 2.2 0.8
+  }
+  locked TRUE
+}
+DEF SHELF_R2_B Solid {
+  translation 5 1.1 -3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.55 0.28 0.1
+        roughness 0.7
+      }
+      geometry Box {
+        size 2 2.2 0.8
+      }
+    }
+  ]
+  name "shelf_R2_B"
+  boundingObject Box {
+    size 2 2.2 0.8
+  }
+  locked TRUE
+}
+DEF SHELF_R2_C Solid {
+  translation 7.5 1.1 -3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.55 0.28 0.1
+        roughness 0.7
+      }
+      geometry Box {
+        size 2 2.2 0.8
+      }
+    }
+  ]
+  name "shelf_R2_C"
+  boundingObject Box {
+    size 2 2.2 0.8
+  }
+  locked TRUE
+}
+DEF SHELF_R3_A Solid {
+  translation 2.5 1.1 5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.55 0.28 0.1
+        roughness 0.7
+      }
+      geometry Box {
+        size 2 2.2 0.8
+      }
+    }
+  ]
+  name "shelf_R3_A"
+  boundingObject Box {
+    size 2 2.2 0.8
+  }
+  locked TRUE
+}
+DEF SHELF_R3_B Solid {
+  translation 5 1.1 5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.55 0.28 0.1
+        roughness 0.7
+      }
+      geometry Box {
+        size 2 2.2 0.8
+      }
+    }
+  ]
+  name "shelf_R3_B"
+  boundingObject Box {
+    size 2 2.2 0.8
+  }
+  locked TRUE
+}
+DEF SHELF_R3_C Solid {
+  translation 7.5 1.1 5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.55 0.28 0.1
+        roughness 0.7
+      }
+      geometry Box {
+        size 2 2.2 0.8
+      }
+    }
+  ]
+  name "shelf_R3_C"
+  boundingObject Box {
+    size 2 2.2 0.8
+  }
+  locked TRUE
+}
+DEF CHARGING_STATION Solid {
+  translation 0 0.3 12
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.1 0.65 0.3
+        roughness 0.5
+        emissiveColor 0.05 0.35 0.15
+      }
+      geometry Box {
+        size 4 0.05 2
+      }
+    }
+    Pose {
+      translation -1.5 0.5 0
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.1 0.65 0.3
+            emissiveColor 0.02 0.45 0.1
+          }
+          geometry Cylinder {
+            height 1
+            radius 0.08
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 1.5 0.5 0
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.1 0.65 0.3
+            emissiveColor 0.02 0.45 0.1
+          }
+          geometry Cylinder {
+            height 1
+            radius 0.08
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0.9 -1
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.05 0.05 0.05
+            emissiveColor 0.1 0.8 0.2
+          }
+          geometry Box {
+            size 1 0.3 0.05
+          }
+        }
+      ]
+    }
+  ]
+  name "charging_station"
+  boundingObject Box {
+    size 4 0.6 2
+  }
+  locked TRUE
+}
+DEF LOADING_DOCK Solid {
+  translation 0 0.25 -13
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.75 0.55 0.1
+        roughness 0.8
+      }
+      geometry Box {
+        size 6 0.5 2.5
+      }
+    }
+    Pose {
+      translation 0 0.26 -1.25
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.9 0.85 0
+            roughness 0.6
+          }
+          geometry Box {
+            size 6 0.02 0.1
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 1.2 -1.3
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.3 0.3 0.3
+            roughness 0.7
+          }
+          geometry Box {
+            size 3 2 0.1
+          }
+        }
+      ]
+    }
+  ]
+  name "loading_dock"
+  boundingObject Box {
+    size 6 0.5 2.5
+  }
+  locked TRUE
+}
+DEF LANE_CENTRE Solid {
+  translation 0 0.011 0
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.9 0.8 0.05
+        roughness 1
+      }
+      geometry Box {
+        size 0.12 0.001 28
+      }
+    }
+  ]
+  name "lane_centre_line"
+  locked TRUE
+}
+DEF LANE_LEFT_EDGE Solid {
+  translation -1.1 0.011 0
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.9 0.8 0.05
+        roughness 1
+      }
+      geometry Box {
+        size 0.08 0.001 28
+      }
+    }
+  ]
+  name "lane_left_edge"
+  locked TRUE
+}
+DEF LANE_RIGHT_EDGE Solid {
+  translation 1.1 0.011 0
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.9 0.8 0.05
+        roughness 1
+      }
+      geometry Box {
+        size 0.08 0.001 28
+      }
+    }
+  ]
+  name "lane_right_edge"
+  locked TRUE
+}
+DEF CROSS_LANE_1 Solid {
+  translation 0 0.011 -6.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.9 0.8 0.05
+        roughness 1
+      }
+      geometry Box {
+        size 18 0.001 0.1
+      }
+    }
+  ]
+  name "cross_lane_1"
+  locked TRUE
+}
+DEF CROSS_LANE_2 Solid {
+  translation 0 0.011 1.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.9 0.8 0.05
+        roughness 1
+      }
+      geometry Box {
+        size 18 0.001 0.1
+      }
+    }
+  ]
+  name "cross_lane_2"
+  locked TRUE
+}
+DEF CROSS_LANE_3 Solid {
+  translation 0 0.011 9
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.9 0.8 0.05
+        roughness 1
+      }
+      geometry Box {
+        size 18 0.001 0.1
+      }
+    }
+  ]
+  name "cross_lane_3"
+  locked TRUE
+}
+DEF CHARGING_ZONE_MARKER Solid {
+  translation 0 0.012 12
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0.8 0.2
+        roughness 1
+      }
+      geometry Box {
+        size 4 0.001 2
+      }
+    }
+  ]
+  name "charging_zone_marker"
+  locked TRUE
+}
+DEF DOCK_ZONE_MARKER Solid {
+  translation 0 0.012 -13
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.9 0.6 0
+        roughness 1
+      }
+      geometry Box {
+        size 6 0.001 2.5
+      }
+    }
+  ]
+  name "dock_zone_marker"
+  locked TRUE
+}
+DEF OVERHEAD_CAM_MOUNT Robot {
+  translation 0 4.9 0
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.1 0.1 0.1
+        roughness 0.3
+        metalness 0.7
+      }
+      geometry Box {
+        size 0.3 0.2 0.3
+      }
+    }
+    DEF OVERHEAD_CAMERA Camera {
+      translation 0 -0.15 0
+      rotation 1 0 0 -1.5708
+      name "overhead_camera"
+      fieldOfView 1.5
+      width 640
+      height 480
+      far 20
+    }
+  ]
+  name "overhead_cam_mount"
+  boundingObject Box {
+    size 0.3 0.2 0.3
+  }
+  locked TRUE
+  controller "<none>"
+}
+DEF R01 Pioneer3dx {
+  hidden position_0_0 2.364493605518612
+  hidden position_0_1 -0.01523759607858357
+  hidden position_0_2 0.0016320808050990523
+  hidden rotation_1 0.8602609738105635 0.3605211539575993 0.36052122612626025 1.7207506044955507
+  hidden position_1_0 -2.1079438905864896
+  hidden rotation_2 -1 0 0 2.1079438905864896
+  hidden rotation_4 0.5802604794020108 -0.5802604799207655 -0.5714853904399234 2.103214658957228
+  hidden rotation_9 0.5770359174123301 -0.5770359173566108 -0.5779784598897484 2.0934529702931846
+  translation -0.07218898557632429 0.10492086472652981 -11.571637774479013
+  rotation -0.6608618261091156 0.5167391753657148 0.544281426684841 1.9441870368718395
+  name "R01"
+  controller "robot_controller"
+  controllerArgs [
+    "R01"
+  ]
+  extensionSlot [
+    Emitter {
+      channel 1
+    }
+    Receiver {
+      channel 1
+    }
+  ]
+}
+DEF R02 Pioneer3dx {
+  hidden position_0_0 2.7728928367482113
+  hidden position_0_1 0.0018251090425428172
+  hidden position_0_2 -0.004095374450933055
+  hidden rotation_1 0.7179016397453827 0.49224849680818783 0.49224856834831976 1.8963131908292232
+  hidden position_1_0 -4.466478617519412
+  hidden rotation_2 -1 0 0 4.466478617519412
+  hidden rotation_4 0.5769987061535183 -0.5769987060912063 -0.5780527538782594 2.093341593525924
+  hidden rotation_9 0.5781368109638291 -0.5781368111035133 -0.5757739621202355 2.096761074421485
+  translation 0.09137590798013495 0.10494059829599356 -6.707773322306959
+  rotation -0.8358347675689276 -0.4050047453571368 -0.37060949469920135 1.768523043176687
+  name "R02"
+  controller "robot_controller"
+  controllerArgs [
+    "R02"
+  ]
+  extensionSlot [
+    Emitter {
+      channel 2
+    }
+    Receiver {
+      channel 2
+    }
+  ]
+}
+DEF R03 Pioneer3dx {
+  hidden position_0_0 8.343169223292545
+  hidden position_0_1 0.0024046741995710475
+  hidden position_0_2 -0.004505556516937795
+  hidden rotation_1 -0.9429802655374582 -0.23535949738304557 -0.2353595670426529 4.653712799182364
+  hidden position_1_0 -1.368339699716837
+  hidden rotation_2 -1 0 0 1.368339699716837
+  hidden rotation_4 0.5768869327368276 -0.5768869326547208 -0.5782758284501632 2.093007217567088
+  hidden rotation_9 0.5782154112341424 -0.5782154113878061 -0.5756160840742391 2.096998230956585
+  translation -1.8835367329532702 0.10490086266086514 1.4987493986451932
+  rotation -0.9057084794374712 -0.31703376591113863 -0.2813925044262287 1.6832447471663843
+  name "R03"
+  controller "robot_controller"
+  controllerArgs [
+    "R03"
+  ]
+  extensionSlot [
+    Emitter {
+      channel 3
+    }
+    Receiver {
+      channel 3
+    }
+  ]
+}
+DEF R04 Pioneer3dx {
+  hidden position_0_0 3.776285192370701
+  hidden position_0_1 -0.005977171279071133
+  hidden position_0_2 -2.026005435166722e-05
+  hidden rotation_1 0.33659695153460706 0.6658462334878625 0.6658462927490367 2.492222829869513
+  hidden position_1_0 -0.5324126446604388
+  hidden rotation_2 -1 0 0 0.5324126446604387
+  hidden rotation_4 0.5784971430441055 -0.5784971432479091 -0.5750496593719673 2.097849352396194
+  hidden rotation_9 0.5773541682097418 -0.577354168210433 -0.5773424710697075 2.094406697219033
+  translation 0.5243995188679338 0.10492895620889918 6.76988216551203
+  rotation 0.009582402690576157 0.7070801862089968 0.7070684463539058 3.102619682084201
+  name "R04"
+  controller "robot_controller"
+  controllerArgs [
+    "R04"
+  ]
+  extensionSlot [
+    Emitter {
+      channel 4
+    }
+    Receiver {
+      channel 4
+    }
+  ]
+}
+DEF NEUROSPHERE_SUPERVISOR Robot {
+  translation 0 5 0
+  children [
+    Emitter {
+      name "supervisor_emitter"
+      range 50
+    }
+    Receiver {
+      name "supervisor_receiver"
+    }
+  ]
+  name "NeuroSphereSupervisor"
+  controller "supervisor_controller"
+  supervisor TRUE
+}
